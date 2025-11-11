@@ -1,0 +1,9 @@
+{
+  "name": "saasykit/catalog-installer",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "SaasyKit\\CatalogInstaller\\": "src/"
+    }
+  }
+}

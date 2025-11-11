@@ -1,0 +1,23 @@
+{
+  "code": "notes",
+  "vendor": "Acme",
+  "name": "Notes",
+  "version": "1.0.0",
+  "description": "Simple Notes module demo",
+  "icon": "static/icon.png",
+  "server": {
+    "laravel": {
+      "service_provider": "Acme\\\\Notes\\\\Providers\\\\NotesServiceProvider",
+      "routes": [
+        "routes/web.php"
+      ]
+    }
+  },
+  "compat": {
+    "laravel": "^11",
+    "app": ">=1.0"
+  },
+  "requires": {
+    "php": ">=8.2"
+  }
+}

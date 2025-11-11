@@ -1,0 +1,16 @@
+{
+  "name": "acme/notes",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "Acme\\\\Notes\\\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Acme\\\\Notes\\\\Providers\\\\NotesServiceProvider"
+      ]
+    }
+  }
+}

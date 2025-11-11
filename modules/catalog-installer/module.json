@@ -1,0 +1,19 @@
+{
+  "code": "catalog-installer",
+  "name": "Catalog & Installer",
+  "version": "1.0.0",
+  "description": "Core catalog and module installer for SaasyKit.",
+  "icon": "static/icon.png",
+  "server": {
+    "laravel": {
+      "service_provider": "SaasyKit\\CatalogInstaller\\Providers\\CatalogInstallerServiceProvider"
+    }
+  },
+  "compat": {
+    "laravel": "^11",
+    "app": ">=1.0"
+  },
+  "requires": {
+    "php": ">=8.2"
+  }
+}
